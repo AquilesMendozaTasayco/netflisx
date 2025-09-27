@@ -1,0 +1,42 @@
+.movie-row {
+    display: flex;
+    flex-direction: column;
+    color: #fff;
+    padding: 0 40px;
+}
+
+.movie-row h2 {
+    font-weight: 400;
+}
+
+.slider {
+    display: flex;
+    overflow-x: hidden;
+    gap: 10px;
+    scroll-behavior: smooth;
+}
+
+.slider-container {
+    position: relative;
+    display: flex;
+    align-items: center;
+}
+
+.left-btn,
+.right-btn {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  background-color: transparent;
+  border: none;
+  color:  rgba(0,0,0,0.5);
+  font-size: 30px;
+  cursor: pointer;
+  z-index: 10;
+  padding: 5px 10px;
+  border-radius: 50%;
+}
+
+
+.left-btn { left: 0; }
+.right-btn { right: 0; }

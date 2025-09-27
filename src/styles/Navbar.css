@@ -1,0 +1,50 @@
+.nf-header {
+    display: flex;
+    align-items: center;
+    padding: 0 40px;
+    height: 120px;
+}
+
+.nf-header img {
+    width: 200px;
+}
+
+nav ul {
+    display: flex;
+    list-style: none;
+    gap: 40px;
+}
+
+nav a {
+    color: #fff;
+    text-decoration: none;
+    font-weight: 600;
+}
+
+.nf-items {
+    display: flex;
+    margin-left: auto;
+    align-items: center;
+    gap: 25px;
+}
+
+.nf-items a {
+    color: #fff;
+}
+
+.nf-items i {
+    font-size: 20px;
+}
+
+.nf-items img {
+    width: 40px;
+    border-radius: 3px;
+}
+
+.nf-items button {
+    background-color: transparent;
+    border: none;
+    color: #fff;
+    display: flex;
+    cursor: pointer;
+}
